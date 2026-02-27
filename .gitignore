@@ -1,0 +1,6 @@
+*.h5
+*.npz
+.ipynb_checkpoints/
+node_modules/
+__pycache__/
+.DS_Store
